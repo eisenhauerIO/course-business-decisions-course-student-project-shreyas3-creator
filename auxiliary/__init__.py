@@ -1,1 +1,1 @@
-"""Auxiliary functions for the student project notebook."""
+"""Supporting utilities for the receiver research notebook."""

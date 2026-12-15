@@ -1,31 +1,8 @@
-# Byte-compiled / optimized / DLL files
 __pycache__/
-*.py[cod]
-*$py.class
-
-# Jupyter Notebook
-.ipynb_checkpoints/
-
-# pytest
 .pytest_cache/
-
-# Environment
+.ipynb_checkpoints/
 .env
 .venv/
-env/
-venv/
-
-# IDE
-.idea/
-.vscode/
-*.swp
-*.swo
-
-# OS
 .DS_Store
-Thumbs.db
-
-# Distribution / packaging
-dist/
-build/
-*.egg-info/
+model_checkpoints/
+executed.ipynb
